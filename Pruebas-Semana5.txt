@@ -1,0 +1,11 @@
+Ruta: http://localhost:3000
+
+Al acceder a esta ruta, el servidor responde con el mensaje "Servidor activo". Esta es la ruta principal de la aplicación y sirve para comprobar que el servidor está funcionando correctamente.
+
+Ruta: http://localhost:3000/saludo
+
+Al acceder a esta ruta, el servidor responde con el mensaje "Hola comunidad". Esta ruta muestra un saludo simple enviado desde el servidor.
+
+Ruta: http://localhost:3000/mensaje/juan
+
+Al acceder a esta ruta, el servidor responde con el mensaje "Hola juan". La ruta utiliza un parámetro dinámico para personalizar el saludo según el nombre incluido en la dirección web.

@@ -1,0 +1,36 @@
+¿Qué es una ruta (route) en Express?
+
+Una carpeta del computador
+Una dirección que define cómo responde el servidor a una solicitud
+Un archivo de texto
+Un sistema operativo
+
+Una dirección que define cómo responde el servidor a una solicitud
+
+¿Qué método HTTP se usa normalmente para consultar información?
+
+DELETE
+GET
+UPDATE
+SAVE
+
+GET
+
+¿Qué método HTTP se usa normalmente para enviar o registrar información?
+
+POST
+GET
+OPEN
+RUN
+
+POST
+
+¿Qué significa API?
+
+Aplicación para internet
+Interfaz que permite que sistemas o aplicaciones se comuniquen entre sí
+Archivo privado de internet
+Sistema operativo web
+
+Interfaz que permite que sistemas o aplicaciones se comuniquen entre sí
+

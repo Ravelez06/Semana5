@@ -1,0 +1,3 @@
+La ruta `app.post('/reporte')` recibe información enviada por un usuario al servidor mediante una solicitud POST. En este caso, toma el valor de `mensaje` que llega en el cuerpo de la solicitud (`req.body.mensaje`) y responde con un objeto JSON indicando que el reporte fue recibido correctamente.
+
+En una aplicación comunitaria, esta ruta podría servir para que los ciudadanos envíen reportes sobre problemas o necesidades de su comunidad, como daños en vías, fallas en el alumbrado público, problemas ambientales o sugerencias. De esta manera, la información puede ser recibida y procesada por el sistema para dar seguimiento a las solicitudes de la comunidad.
